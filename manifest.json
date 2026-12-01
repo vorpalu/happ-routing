@@ -2,7 +2,7 @@
   "sources": {
     "geosite.dat": {
       "url": "https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest/geosite.dat",
-      "sha256": "946ca255ef542eeeb99eb9b5215a51a73b20007b3780b5bd8defac97a1bad0d2"
+      "sha256": "914d35ee8b753bf9d752219b158fa0e5938826a109cbf7f17c52d5e7a716d1a4"
     },
     "geoip.dat": {
       "url": "https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest/geoip.dat",
@@ -20,7 +20,7 @@
       "sources": [
         "apple"
       ],
-      "entries": 1454
+      "entries": 1426
     },
     "games": {
       "sources": [
@@ -53,8 +53,8 @@
   "geoip_ru_entries": 25421,
   "files": {
     "geosite.dat": {
-      "bytes": 103514,
-      "sha256": "2f47cad07716cecbb399c8d6c58bfbdb00422d6b4d82b82d57b0dec2c4a1022b"
+      "bytes": 102328,
+      "sha256": "a00ca7b1471faec55ad164c186eacaace051766758ff54fa000b795c514ae9e2"
     },
     "geoip.dat": {
       "bytes": 400498,
