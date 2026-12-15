@@ -2,7 +2,7 @@
   "sources": {
     "geosite.dat": {
       "url": "https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest/geosite.dat",
-      "sha256": "346e6ea9fe56ad1d72d5b1b9a91cd849fdfae705c09c4c2619e283d53e7fbf4d"
+      "sha256": "39938593b6cbc7b143daf4ab057a3576fe01a77f0d7b140def3f9f96e182b1b2"
     },
     "geoip.dat": {
       "url": "https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest/geoip.dat",
@@ -14,7 +14,7 @@
       "sources": [
         "category-ru"
       ],
-      "entries": 1080
+      "entries": 1087
     },
     "apple": {
       "sources": [
@@ -47,14 +47,14 @@
       "sources": [
         "category-ads-all"
       ],
-      "entries": 912
+      "entries": 911
     }
   },
   "geoip_ru_entries": 25473,
   "files": {
     "geosite.dat": {
-      "bytes": 102677,
-      "sha256": "93c001e5d2a0b13c900c2a3a0d214dd60e0d47a94a8f30e1f15570988f615f73"
+      "bytes": 102770,
+      "sha256": "a1647b5885a797e5affb0e50ce9964d21ea0168e8df4314fd214ed2651214a1f"
     },
     "geoip.dat": {
       "bytes": 401150,
