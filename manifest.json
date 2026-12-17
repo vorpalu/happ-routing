@@ -2,11 +2,11 @@
   "sources": {
     "geosite.dat": {
       "url": "https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest/geosite.dat",
-      "sha256": "565d7c61d6b9c2510de96df7676641859f8741244ef6288b07282d7d6d37a9ba"
+      "sha256": "efc67820c087c8ab64add55bb659ae8dc539692f799304d817d5a2fc3298937b"
     },
     "geoip.dat": {
       "url": "https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest/geoip.dat",
-      "sha256": "51f2d65dc6427334235b09e1477963c087241d25f0c16bbf9da744d1f4b51013"
+      "sha256": "ccffaf79d3d76e0474ebdf5c9abc33cd6912f68a22898abddf32c8c063f0eeef"
     }
   },
   "geosite_categories": {
@@ -50,15 +50,15 @@
       "entries": 911
     }
   },
-  "geoip_ru_entries": 25473,
+  "geoip_ru_entries": 25492,
   "files": {
     "geosite.dat": {
       "bytes": 102799,
       "sha256": "a410bb4cd1856c5bdbc822b8f255c5bd48e51be663e969519eae3770e90d4cc9"
     },
     "geoip.dat": {
-      "bytes": 401150,
-      "sha256": "df7acb8fbcfde60d47dd028a5ef8b9990974de2cbc6eb7631bc8eb761e9114ee"
+      "bytes": 401628,
+      "sha256": "4af741833666a58ed8b876ca0befad637c8ceee6371433cb27ef1f76eaf81931"
     },
     "xray-json.json": {
       "bytes": 3357,
