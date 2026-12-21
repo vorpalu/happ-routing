@@ -2,7 +2,7 @@
   "sources": {
     "geosite.dat": {
       "url": "https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest/geosite.dat",
-      "sha256": "9a8ec164b9b9f15636d2f8c10ebb3340d39e9d54dd2a541e368aa55fd76b12ca"
+      "sha256": "2b349a80639f4bff8c31b8fe485d8149343c169028beaeded16599f2585fbce4"
     },
     "geoip.dat": {
       "url": "https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest/geoip.dat",
@@ -28,7 +28,7 @@
         "category-games",
         "category-game-platforms-download"
       ],
-      "entries": 1036
+      "entries": 1058
     },
     "games-proxy": {
       "sources": [
@@ -53,8 +53,8 @@
   "geoip_ru_entries": 25492,
   "files": {
     "geosite.dat": {
-      "bytes": 102799,
-      "sha256": "a410bb4cd1856c5bdbc822b8f255c5bd48e51be663e969519eae3770e90d4cc9"
+      "bytes": 103286,
+      "sha256": "bc33148139642c20122331c69e1eebdeb71299fdcdb3a34682165098895d543d"
     },
     "geoip.dat": {
       "bytes": 401628,
