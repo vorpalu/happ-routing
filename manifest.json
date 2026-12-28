@@ -2,7 +2,7 @@
   "sources": {
     "geosite.dat": {
       "url": "https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest/geosite.dat",
-      "sha256": "1539862baf6ba6116a7021f47cc1966da4df3f8422f38fb7d17791e81b7a2cd6"
+      "sha256": "a483b587fb5662dbe383b0c96af7284e43992bc6d2aefff322e4005993bb51bc"
     },
     "geoip.dat": {
       "url": "https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest/geoip.dat",
